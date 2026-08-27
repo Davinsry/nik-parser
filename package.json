@@ -1,0 +1,21 @@
+{
+  "name": "@Davinsry/nik-parser",
+  "version": "1.0.0",
+  "description": "Bongkar NIK KTP Indonesia jadi provinsi, tanggal lahir, dan jenis kelamin. Nol dependensi.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": ["index.js"],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["nik", "ktp", "indonesia", "parser", "identitas"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Davinsry/nik-parser.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
